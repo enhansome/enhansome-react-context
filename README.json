@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-26T01:53:55Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "reduxjs",
             "repo": "react-redux",
-            "stars": 23423,
+            "stars": 23422,
             "topics": [
               "react",
               "redux"
@@ -64,8 +64,8 @@
             "id": 127461319,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:47:50Z",
-            "open_issues": 6,
+            "last_commit": "2026-12-01T00:16:16Z",
+            "open_issues": 7,
             "owner": "diegohaz",
             "repo": "constate",
             "stars": 4004,
@@ -557,7 +557,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:27:14.735Z",
+    "last_updated": "2026-12-01T01:54:12.874Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of stuff related to the new React Context API",
